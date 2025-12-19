@@ -1,2 +1,23 @@
-# Image-Steganography-Security-Project
-Developed a web-based image steganography encryption and decryption system that securely hides encrypted messages within digital images. The platform enables safe data transmission by combining cryptography with steganographic techniques, ensuring confidentiality and resistance to unauthorized access.
+<<<<<<< HEAD
+# Hidy - Image Steganography Tool
+
+## Setup & Run
+
+1. Clone the repository:
+```bash
+git clone https://github.com/YoussefAzouzi/security-project
+cd security-project
+```
+
+2. Install requirements:
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the app:
+```bash
+python Hidy.py
+```
+=======
+# security-project
+>>>>>>> 146973bbd017e25158fc5c4d5cd5389ae3dc1077
